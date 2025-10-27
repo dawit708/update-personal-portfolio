@@ -151,18 +151,23 @@ width: 35vw;
   color: white;
   font-size: 4.5rem;
 }
+.Biography h4{
+  line-height: 25px;
+}
 .about-content h2{
   text-align: left;
   line-height:1.2;
 }
-.about-content h3{
+.about-content p{
   font-size: 2.6rem;
+  line-height: 25px;
 }
 .about-content p{
   font-size: 1.6rem;
   margin:2rem,0 ;
   color: white;
   font-size: 15px;
+  line-height: 25px;
 }
 .btn a{
   text-align: center;
@@ -272,6 +277,9 @@ transform: scale(1.1);
   height: 5rem;
   background-color: #262840;
   border-radius: 50%;
+}
+.about-content h2{
+   margin-bottom: 20px;
 }
 .portfolio-layer i{
   font-size: 1rem;
